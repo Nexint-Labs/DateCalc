@@ -9,6 +9,9 @@ def strip_ANSI_colors(txt: str) -> str:
     Remove ANSI color escapes from string.
     https://www.reddit.com/r/learnpython/comments/1onbjfp/why_length_of_colored_string_is_longer_than_same/
     we love searching random reddit for this btw LOL
+    
+    >>> strip_ANSI_colors('\x1b[38;2;255;255;255mT\x1b[38;2;255;255;255me\x1b[38;2;255;255;255ms\x1b[38;2;255;255;255mt\x1b[0m')
+    Test
     """
     return re.sub(r"\x1b\[[0-9;]*m", "", txt)
 
@@ -68,8 +71,10 @@ def gradient(output: str, start: str, end: str | None = None) -> str:
     """
     Return a little gradient! :)
     
+    I finally did a gradient ANSI thingy myself screw you AI-
+    
     >>> gradient("Test", "FFFFFF", "FFFFFF")
-    Test
+    '\x1b[38;2;255;255;255mT\x1b[38;2;255;255;255me\x1b[38;2;255;255;255ms\x1b[38;2;255;255;255mt\x1b[0m'
     """
     if end == None:
         end = start
@@ -89,9 +94,12 @@ def gradient(output: str, start: str, end: str | None = None) -> str:
         # this is just bull
         # idk why this works but it does
         # wack bypass trust
-        diff_r = round(((end_r - start_r) / (len(output) - 1)) * i)
-        diff_g = round(((end_g - start_g) / (len(output) - 1)) * i)
-        diff_b = round(((end_b - start_b) / (len(output) - 1)) * i)
+        output_len = len(output) - 1
+        if(len(output) == 1):
+            output_len = 2
+        diff_r = round(((end_r - start_r) / output_len) * i)
+        diff_g = round(((end_g - start_g) / output_len) * i)
+        diff_b = round(((end_b - start_b) / output_len) * i)
         printed += f"\033[38;2;{start_r + diff_r};{start_g + diff_g};{start_b + diff_b}m{char}"
     printed += "\033[0m"
     
