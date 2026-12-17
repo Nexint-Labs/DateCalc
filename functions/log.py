@@ -117,3 +117,14 @@ def info(output: str) -> None:
     print(gradient("[INFO]", "FFFFFF", None), output)
     return None
     
+def warn(output: str) -> None:
+    """
+    Print a warn statement lol
+    
+    >>> warn("Test")
+    [WARN] Test
+    """
+    
+    print(gradient("[WARN]", "FFFF00", None), output)
+    return None
+    
