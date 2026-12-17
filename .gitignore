@@ -182,6 +182,7 @@ cython_debug/
 
 # Node.js
 node_modules/
+logs/
 
 # Python
 .venv/
