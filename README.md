@@ -11,4 +11,10 @@ No tutorial on how this works :P
 
 License in LICENSE file (SYP License)
 
+## Requirements
+
+- Python 3.14
+- Node.js 24
+- venv idk lol
+
 - Nexint
