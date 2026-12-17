@@ -17,4 +17,49 @@ License in LICENSE file (SYP License)
 - Node.js 24
 - venv idk lol
 
+## Installation
+
+### Prerequisites
+
+- Python 3.14
+- Git
+
+### Setup
+
+1. Clone the repository and open its directory.
+
+2. Create a virtual environment.
+
+   ```bat
+   python -m venv .venv
+   ```
+
+3. Activate the virtual environment.
+
+   ```bat
+   .venv\Scripts\activate
+   ```
+
+4. Install the dependencies.
+
+   ```bat
+   python -m pip install -r requirements.txt
+   ```
+
+### Running DateCalc
+
+```bat
+python main.py
+```
+
+### Running tests
+
+```bat
+python -m pytest
+```
+
+## AI
+
+AI was only used for finding resources (search is incompetent sometimes), the code is basically fully my own
+
 - Nexint
