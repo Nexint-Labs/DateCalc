@@ -17,23 +17,45 @@ module.exports = {
     async command(command) {
         switch (command.split(" ")[0].toLowerCase()) {
             case "/calc": // Prints various things. This mostly serves as a developer command.
-                let name_1;
+                let name1;
                 if (command.split(" ")[1] != undefined) {
-                    name_1 = command.split(" ")[1].toLowerCase();
+                    name1 = command.split(" ")[1].toLowerCase();
                 } else {
                     log.warn("You cannot calculate the odds of someone who does not exist.")
                     return true;
                 }
-                let name_2
+                let name2
                 if (command.split(" ")[2] != undefined) {
-                    name_2 = command.split(" ")[2].toLowerCase();
+                    name2 = command.split(" ")[2].toLowerCase();
                 } else {
                     log.warn("You cannot calculate the odds of dating yourself.")
                     return true;
                 }
 
-                log.info(`Your odds of dating ${name_2} are approx. ${(Math.random() * 100).toFixed(2)} percent!`)
-                
+                if (name1 == name2) {
+                    log.warn("You cannot calculate the odds of dating yourself.")
+                    return true;
+                }
+
+                let totalLetters = 0;
+                let sameLetters = 0;
+                for (let i = 0; i < name1.length; i++) {
+                    for (let j = 0; j < name2.length; j++) {
+                        totalLetters += 1;
+                        if (name1.charAt(i) == name2.charAt(j)) {
+                            sameLetters += 1;
+                        }
+                    }
+                }
+
+                let rand = Math.random() * 100
+                rand /= totalLetters
+                rand += ((sameLetters - 1) / totalLetters) * 100
+                log.info(`${name1}'s odds of dating ${name2} are approx. ${(rand).toFixed(2)} percent!`)
+                log.info(`Stats gathered from:`)
+                log.info(`- ${totalLetters} total letters`)
+                log.info(`- ${sameLetters} same letters`)
+
                 return true;
             default:
                 return false;
