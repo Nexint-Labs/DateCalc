@@ -1,16 +1,21 @@
 import sys
 from functions.log import gradient
 
-def prompt(output: str) -> str:
+PROMPT_TEXT = "DateCalc > "
+PROMPT_COLOR = "FFcccc"
+
+def prompt(output: str | None = None) -> str:
     """
     Receive a users input with type safety
     """
+    if output == None:
+        output = PROMPT_TEXT
     
     valid = False
     result = ""
     while(not valid):
         try:
-            result = input(output)
+            result = input(gradient(output, PROMPT_COLOR))
         except KeyboardInterrupt:
             print()
             print(f"{gradient("Ctrl-C Pressed.", "CCFFFF", "FFCCFF")}")

@@ -4,3 +4,5 @@
 |    Logs are turned on by default.    |
 ----------------------------------------
 [SUCCESS] [4:50:50 AM] Done in 33.991ms!
+[EVENT] [4:52:33 AM] Shutdown triggered by: Ctrl-C
+[EVENT] [4:52:33 AM] Closing all apps...

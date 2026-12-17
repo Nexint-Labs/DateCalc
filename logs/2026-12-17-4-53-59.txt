@@ -1,0 +1,8 @@
+-----------------Info-------------------
+|  These logs are for debug purposes.  |
+|    Logging is optional with conf.    |
+|    Logs are turned on by default.    |
+----------------------------------------
+[SUCCESS] [4:53:59 AM] Done in 35.128ms!
+[EVENT] [4:54:06 AM] Shutdown triggered by: Ctrl-C
+[EVENT] [4:54:06 AM] Closing all apps...

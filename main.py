@@ -9,4 +9,6 @@ if __name__ == "__main__":
     log.info(centered("Calculate your chances of"))
     log.info(centered(f"finding a {gradient("girlfriend", "ccFFFF", "FFccFF")}!~"))
     log.info(centered("Nex 2026", "-"))
-    name = prompt(gradient("Enter your name! > ", "ccFFFF", "FFccFF"))
+    log.info(gradient("Please enter your name:", "ccFFFF", "FFccFF"))
+    name = prompt()
+    log.info(f"Your name is: {gradient(name, "ccFFFF", "FFccFF")}")
