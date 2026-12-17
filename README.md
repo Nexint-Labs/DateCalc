@@ -11,18 +11,14 @@ No tutorial on how this works :P
 
 License in LICENSE file (SYP License)
 
-## Requirements
-
-- Python 3.14
-- Node.js 24
-- venv idk lol
-
 ## Installation
 
 ### Prerequisites
 
 - Python 3.14
+- Node.js 24
 - Git
+- venv idk lol
 
 ### Setup
 
@@ -40,10 +36,16 @@ License in LICENSE file (SYP License)
    .venv\Scripts\activate
    ```
 
-4. Install the dependencies.
+4. Install python dependencies.
 
    ```bat
    python -m pip install -r requirements.txt
+   ```
+
+5. Install JS dependencies.
+
+   ```bat
+   npm install
    ```
 
 ### Running DateCalc

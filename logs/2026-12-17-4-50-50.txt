@@ -1,0 +1,6 @@
+-----------------Info-------------------
+|  These logs are for debug purposes.  |
+|    Logging is optional with conf.    |
+|    Logs are turned on by default.    |
+----------------------------------------
+[SUCCESS] [4:50:50 AM] Done in 33.991ms!
