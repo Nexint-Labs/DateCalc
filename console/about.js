@@ -1,3 +1,4 @@
+const { gradient } = require("@nexint/lumina/core/gradient");
 const { log } = require("@nexint/lumina/core/log.mjs");
 
 module.exports = {
@@ -17,6 +18,7 @@ module.exports = {
     async command(command) {
         switch (command.split(" ")[0].toLowerCase()) {
             case "/calc": // Prints various things. This mostly serves as a developer command.
+                
                 let name1;
                 if (command.split(" ")[1] != undefined) {
                     name1 = command.split(" ")[1].toLowerCase();
@@ -24,6 +26,7 @@ module.exports = {
                     log.warn("You cannot calculate the odds of someone who does not exist.")
                     return true;
                 }
+                
                 let name2
                 if (command.split(" ")[2] != undefined) {
                     name2 = command.split(" ")[2].toLowerCase();
@@ -39,22 +42,43 @@ module.exports = {
 
                 let totalLetters = 0;
                 let sameLetters = 0;
+
+                totalLetters += name1.length
+                totalLetters += name2.length
+
                 for (let i = 0; i < name1.length; i++) {
+                    same = false
                     for (let j = 0; j < name2.length; j++) {
-                        totalLetters += 1;
-                        if (name1.charAt(i) == name2.charAt(j)) {
+                        if (name1.charAt(i) == name2.charAt(j) && same == false) {
                             sameLetters += 1;
+                            same = true
+                        }
+                    }
+                }
+                
+                for (let i = 0; i < name2.length; i++) {
+                    same = false
+                    for (let j = 0; j < name1.length; j++) {
+                        if (name2.charAt(i) == name1.charAt(j) && same == false) {
+                            sameLetters += 1;
+                            same = true
                         }
                     }
                 }
 
                 let rand = Math.random() * 100
-                rand /= totalLetters
-                rand += ((sameLetters - 1) / totalLetters) * 100
+                rand /= (totalLetters + 1)
+                rand += (sameLetters / (totalLetters + 1)) * 100
                 log.info(`${name1}'s odds of dating ${name2} are approx. ${(rand).toFixed(2)} percent!`)
-                log.info(`Stats gathered from:`)
-                log.info(`- ${totalLetters} total letters`)
-                log.info(`- ${sameLetters} same letters`)
+                if(rand < 5){
+                    log.info(`${gradient(name1, "#ccFFFF", "#FFccFF")} does NOT have a chance...`)
+                } else if(rand < 50){
+                    log.info(`${gradient(name1, "#ccFFFF", "#FFccFF")} has a good chance...`)
+                } else if(rand < 75){
+                    log.info(`${gradient(name1, "#FFcccc", "#FFcccc")} should totally go for it!`)
+                } else {
+                    log.info(`${gradient(name1, "#FFcccc", "#FFcccc")}, PLEASE go for it!`)
+                }
 
                 return true;
             default:
