@@ -9,7 +9,7 @@ Additionally, I'm trying to practice python coding for real world applications.
 
 No tutorial on how this works :P
 
-License in LICENSE file (SYP License) - Note that the license is AI generated (because I despise doing paperwork :P)
+License in LICENSE file (SYP-NC-SA) - Note that the license is AI generated (because I despise doing paperwork :P)
 
 ## Installation
 
@@ -51,8 +51,20 @@ npm install
 ### Running DateCalc
 
 ```bat
-python main.py
+python main.py <modify>
 ```
+
+```bat
+node index.js
+/calc <name> <name2> <modify>
+```
+
+* Modify is an optional parameter.
+* Name and name2 are not optional
+
+Use cases:
+- Javascript for quick mass calculation (with a planned API)
+- Python for actual use
 
 ### Running tests
 

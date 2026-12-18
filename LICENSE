@@ -1,13 +1,16 @@
 ------------------------------------------
 
-The "Screw You Paperwork" License
+The "Screw You Paperwork" License  
+NonCommercial-ShareAlike Edition (SYP-NC-SA)
+Version 1.1.0
+
 ------------------------------------------
 
 Copyright (C) 2026 Nexint (<business@nexint.ca>)
 
-This software is licensed under the "SYP" license.
+This software is licensed under the "SYP-NC-SA" license.
 
-Permission is hereby granted, free of charge, to use, copy, modify, distribute, sublicense, and sell copies of this software and its derivatives, subject to the conditions and exceptions of this license and to the extent that the applicable rights are held by the licensor.
+Permission is hereby granted, free of charge, to use, copy, modify, distribute, and sublicense copies of this software and its derivatives for noncommercial purposes, subject to the conditions and exceptions of this license and to the extent that the applicable rights are held by the licensor.
 
 Do whatever you want with this project, subject to the terms of this license, and please do not make the owner of this project file paperwork against you.
 
@@ -17,43 +20,103 @@ Screw you Paperwork.
 
 ------------------------------------------
 
-Exceptions
+Conditions
+
 ------------------------------------------
 
-1) The project creator reserves the right to terminate permissions granted to any individual or entity under this license at any time, at their sole discretion, with or without cause, to the maximum extent permitted by applicable law.
+1) **NonCommercial Use**
+
+The software and its derivatives may not be used for commercial purposes without express written permission from the original licensor.
+
+Commercial purposes include, but are not limited to:
+
+- Selling, renting, or commercially licensing the software or its derivatives.
+- Incorporating the software or its derivatives into a commercial product or service.
+- Using the software or its derivatives in connection with business operations.
+- Providing services utilizing the software or its derivatives in exchange for compensation.
+- Monetizing the software or its derivatives through advertisements, subscriptions, paid access, or other direct or indirect commercial arrangements.
+
+Personal, educational, research, and other genuinely noncommercial uses are permitted, subject to the remaining terms of this license.
+
+The availability of the software or a service free of charge does not, by itself, establish that its use is noncommercial.
+
+2) **ShareAlike**
+
+Any modification, adaptation, fork, remix, or other derivative work of the software that is distributed or made available to third parties must be licensed under this same license, without additional restrictions inconsistent with its terms, unless expressly authorized in writing by the original licensor.
+
+The corresponding source code of the covered software and its derivatives must be made available to recipients in the preferred form for making modifications.
+
+Where a modified version of the software is made available for interaction over a computer network, its corresponding source code must also be made available to users interacting with that version.
+
+Private modifications that are neither distributed nor made available to third parties are not required to be publicly disclosed.
+
+Independent works that are merely distributed alongside, communicate with, or otherwise interact with the software are not subject to this condition solely because of that relationship.
+
+3) **Downstream License Grant**
+
+As a condition of exercising permissions under this license to create derivative works, each person or entity creating such derivative works hereby grants the original licensor a perpetual, irrevocable, worldwide, royalty-free, non-exclusive, transferable, and sublicensable license over their original contributions to those derivative works, to the extent that they hold the necessary rights.
+
+This grant includes the rights to use, reproduce, modify, adapt, incorporate, distribute, publicly display, publicly perform, sublicense, commercially exploit, and otherwise utilize those contributions, including as part of proprietary software or software distributed under different licensing terms.
+
+The original licensor may exercise these rights without further permission, payment, or obligation to license its own resulting works under this license.
+
+This grant applies to original contributions made to derivative works, including downstream forks, modifications, remixes, and adaptations, regardless of whether those contributions are submitted directly to the original project.
+
+Each downstream recipient exercising permissions under this license is independently subject to this condition.
+
+Contributors retain copyright ownership of their original contributions unless ownership is separately assigned through a written agreement.
+
+Nothing in this condition requires contributors to grant rights over unrelated independent works or third-party intellectual property that they do not have authority to license.
+
+The rights granted under this condition may be assigned, transferred, or sublicensed, in whole or in part, without further consent from or compensation to the contributor, including to any holding company, affiliate, successor, assignee, or commercial licensee of the original licensor.
+
+These rights survive termination of this license, withdrawal of contributions, changes in project ownership, corporate restructuring, and any subsequent licensing changes, to the maximum extent permitted by applicable law.
+
+4) **Commercial Licensing**
+
+The original licensor reserves the right to offer the software and any contributions covered by Condition 3 under separate commercial, proprietary, or other licensing agreements.
+
+Such agreements may grant permissions otherwise restricted under this license, including commercial use, proprietary distribution, modification without source disclosure, and sublicensing under different terms.
+
+The existence of a separate licensing agreement does not grant equivalent permissions to other recipients of the software.
+
+The terms of a separate written licensing agreement govern the permissions granted under that agreement.
+
+------------------------------------------
+
+Exceptions
+
+------------------------------------------
+
+1) The original licensor reserves the right to terminate permissions granted to any individual or entity under this license at any time, at their sole discretion, with or without cause, to the maximum extent permitted by applicable law.
 
 Termination takes effect upon receipt of formal written notice expressly stating that permissions under this license have been terminated. Following termination, the recipient may no longer exercise permissions granted under this license.
 
 Termination applies prospectively and does not invalidate activities lawfully undertaken before termination, affect permissions independently granted under other licenses, or terminate permissions lawfully granted to unrelated third parties before termination.
 
-Permissions may be reinstated pursuant to Exception 4.
+Termination does not revoke rights previously granted to the original licensor under Condition 3.
 
-2) If you fall under the "Nexint Blacklist" (<https://api.nexint.org/api/v1/blacklist>), you may not use or redistribute this program or any of its derivatives under this license. This does not apply if you are capable of using this project or program.
+Permissions may be reinstated pursuant to Exception 2.
 
-Restrictions under this exception take effect prospectively upon receipt of written notice.
-
-Permissions may be reinstated pursuant to Exception 4.
-
-3) If you ask the project creator about what you are allowed to do with this project, the project creator reserves the right to terminate your permissions under this license in accordance with the notice and termination procedures established in Exception 1.
-
-This exception does not restrict communications required by applicable law or the exercise of rights that cannot lawfully be waived.
-
-Permissions may be reinstated pursuant to Exception 4.
-
-4) The project creator may, at any point, bypass these exceptions and grant express written permission to anyone, to the extent that the project creator holds the necessary rights.
+2) The original licensor may, at any point, bypass these conditions and exceptions and grant express written permission to anyone, to the extent that the original licensor holds the necessary rights.
 
 Such permission is revocable unless expressly stated otherwise. Revocation takes effect upon receipt of written notice and applies prospectively.
+
+Where a separate written licensing agreement establishes different termination or revocation conditions, those conditions govern the permissions granted under that agreement.
 
 Basically: We do not intend to enforce this license unless you make us file paperwork. However, failure or delay in enforcement does not, by itself, constitute a waiver of any rights or grant additional permissions.
 
 ------------------------------------------
 
 Paperwork because I was told to do so
+
 ------------------------------------------
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 THE FOREGOING DISCLAIMERS AND LIMITATIONS APPLY TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+For the purposes of this license, the original licensor means the copyright holder identified in the original project's copyright notice, or any lawful successor or assignee of the applicable rights. A downstream contributor does not become the original licensor solely by creating or distributing a derivative work.
 
 For the purposes of this license, formal legal communication means a written notice expressly asserting or enforcing legal rights concerning this project, including but not limited to cease-and-desist letters, formal demand letters, notices of infringement, and legal proceedings.
 
@@ -63,9 +126,7 @@ For the purposes of this license, credit means a reasonably visible acknowledgme
 
 A simple acknowledgment identifying the project or its creator is sufficient. A link to the original project is appreciated but not required. Private use does not require credit.
 
-Where software or its derivatives are redistributed under this license, a copy of this license must accompany the distribution.
-
-Do not ask the project creator whether your credit is sufficient. Please refer to Exception 3.
+Where software or its derivatives are redistributed under this license, a copy of this license must accompany the distribution. Existing copyright notices must be preserved, and modifications must be reasonably identified.
 
 Nothing in this license restricts rights independently available under applicable law or grants permissions over intellectual property that the licensor does not have authority to license.
 

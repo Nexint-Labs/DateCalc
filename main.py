@@ -22,6 +22,13 @@ if __name__ == "__main__":
     name_2 = prompt()
     log.info(f"Your potential partner's name is: {gradient(name_2, "ccFFFF", "FFccFF")}")
     
+    # log.info(gradient("Please enter your religion:", "ccFFFF", "FFccFF"))
+    # name_1 = prompt()
+    # log.info(f"Your religion is: {gradient(name_1, "ccFFFF", "FFccFF")}")
+    # log.info(gradient("Please enter your potential partner's religion:", "ccFFFF", "FFccFF"))
+    # name_2 = prompt()
+    # log.info(f"Your potential partner's religion is: {gradient(name_2, "ccFFFF", "FFccFF")}")
+    
     # same name not allowed
     if name_1.lower() == name_2.lower():
         log.warn(f"You cannot date yourself. Safely exiting.")
