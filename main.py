@@ -2,6 +2,7 @@ from functions.log import centered
 from functions.log import gradient
 from functions.input import prompt
 from random import random
+import math
 import functions.log as log
 import sys
 
@@ -30,7 +31,12 @@ if __name__ == "__main__":
     # Define letters
     total_letters = 0 # Total Letter Combos
     same_letters = 0 # Same Letters
+    param_1 = sys.argv[1]
     
+    if param_1 == "":
+        param_1 = 1
+    
+    diff = 1/float(param_1)
     total_letters += len(name_1)
     total_letters += len(name_2)
     
@@ -53,9 +59,11 @@ if __name__ == "__main__":
                 same = True
                 
     # randomization code
-    rand = random() * 100
+    rand = random()
     rand /= (total_letters + 1)
-    rand += ((same_letters) / (total_letters + 1)) * 100
+    rand += ((same_letters) / (total_letters + 1))
+    rand = math.pow(rand, diff) # manipulation to do whatever
+    rand = rand * 100
     rand = round(rand, 2)
     
     # output
