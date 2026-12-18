@@ -18,7 +18,7 @@ if __name__ == "__main__":
     log.info(gradient("Please enter your name:", "ccFFFF", "FFccFF"))
     name_1 = prompt()
     log.info(f"Your name is: {gradient(name_1, "ccFFFF", "FFccFF")}")
-    log.info(gradient("Please enter her/his/their name:", "ccFFFF", "FFccFF"))
+    log.info(gradient("Please enter your potential partner's name:", "ccFFFF", "FFccFF"))
     name_2 = prompt()
     log.info(f"Your potential partner's name is: {gradient(name_2, "ccFFFF", "FFccFF")}")
     
