@@ -1,5 +1,6 @@
 const { gradient } = require("@nexint/lumina/core/gradient");
 const { log } = require("@nexint/lumina/core/log.mjs");
+const { calcDate } = require("../functions/calcOdds");
 
 module.exports = {
     // Example of a help menu given by Lumina
@@ -8,7 +9,7 @@ module.exports = {
     help() {
         return [
             'DateCalc:',
-            `/calc <name 1> <name 2>: Calculate your odds`,
+            `/calc <name 1> <name 2> <odds>: Calculate your odds`,
             `of dating <name2>!`
         ];
     },
@@ -34,41 +35,26 @@ module.exports = {
                     log.warn("You cannot calculate the odds of dating yourself.")
                     return true;
                 }
+                
+                let odds
+                if (command.split(" ")[3] != undefined) {
+                    odds = command.split(" ")[3].toLowerCase();
+                } else {
+                    odds = 1
+                }
+
+                if (!Number.isSafeInteger(Number(odds))){
+                    odds = 1
+                } else {
+                    odds = 1/Number(odds)
+                }
 
                 if (name1 == name2) {
                     log.warn("You cannot calculate the odds of dating yourself.")
                     return true;
                 }
 
-                let totalLetters = 0;
-                let sameLetters = 0;
-
-                totalLetters += name1.length
-                totalLetters += name2.length
-
-                for (let i = 0; i < name1.length; i++) {
-                    same = false
-                    for (let j = 0; j < name2.length; j++) {
-                        if (name1.charAt(i) == name2.charAt(j) && same == false) {
-                            sameLetters += 1;
-                            same = true
-                        }
-                    }
-                }
-                
-                for (let i = 0; i < name2.length; i++) {
-                    same = false
-                    for (let j = 0; j < name1.length; j++) {
-                        if (name2.charAt(i) == name1.charAt(j) && same == false) {
-                            sameLetters += 1;
-                            same = true
-                        }
-                    }
-                }
-
-                let rand = Math.random() * 100
-                rand /= (totalLetters + 1)
-                rand += (sameLetters / (totalLetters + 1)) * 100
+                let rand = await calcDate(name1, name2, odds)
                 log.info(`${name1}'s odds of dating ${name2} are approx. ${(rand).toFixed(2)} percent!`)
                 if(rand < 5){
                     log.info(`${gradient(name1, "#ccFFFF", "#FFccFF")} does NOT have a chance...`)

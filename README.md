@@ -9,7 +9,7 @@ Additionally, I'm trying to practice python coding for real world applications.
 
 No tutorial on how this works :P
 
-License in LICENSE file (SYP License)
+License in LICENSE file (SYP License) - Note that the license is AI generated (because I despise doing paperwork :P)
 
 ## Installation
 
@@ -26,27 +26,27 @@ License in LICENSE file (SYP License)
 
 2. Create a virtual environment.
 
-   ```bat
-   python -m venv .venv
-   ```
+```bat
+python -m venv .venv
+```
 
 3. Activate the virtual environment.
 
-   ```bat
-   .venv\Scripts\activate
-   ```
+```bat
+.venv\Scripts\activate
+```
 
 4. Install python dependencies.
 
-   ```bat
-   python -m pip install -r requirements.txt
-   ```
+```bat
+python -m pip install -r requirements.txt
+```
 
 5. Install JS dependencies.
 
-   ```bat
-   npm install
-   ```
+```bat
+npm install
+```
 
 ### Running DateCalc
 
@@ -63,5 +63,7 @@ python -m pytest
 ## AI
 
 AI was only used for finding resources (search is incompetent sometimes), the code is basically fully my own
+
+Open sourced with love,
 
 - Nexint

@@ -1,8 +1,7 @@
 from functions.log import centered
 from functions.log import gradient
 from functions.input import prompt
-from random import random
-import math
+from functions.calcOdds import calcOdds
 import functions.log as log
 import sys
 
@@ -28,43 +27,14 @@ if __name__ == "__main__":
         log.warn(f"You cannot date yourself. Safely exiting.")
         sys.exit(1)
     
-    # Define letters
-    total_letters = 0 # Total Letter Combos
-    same_letters = 0 # Same Letters
-    param_1 = sys.argv[1]
+    param_1 = None
+    if len(sys.argv) > 1:
+        param_1 = sys.argv[1]
     
-    if param_1 == "":
-        param_1 = 1
+    if type(param_1) is not str:
+        param_1 = "1"
     
-    diff = 1/float(param_1)
-    total_letters += len(name_1)
-    total_letters += len(name_2)
-    
-    # First Name (same letters)
-    for i in range(len(name_1)):
-        
-        # why a boolean help
-        same = False
-        for j in range(len(name_2)):
-            if name_1[i].lower() == name_2[j].lower() and same == False:
-                same_letters += 1
-                same = True
-                
-    # Second Name (same letters)
-    for i in range(len(name_2)):
-        same = False
-        for j in range(len(name_1)):
-            if name_2[i].lower() == name_1[j].lower() and same == False:
-                same_letters += 1
-                same = True
-                
-    # randomization code
-    rand = random()
-    rand /= (total_letters + 1)
-    rand += ((same_letters) / (total_letters + 1))
-    rand = math.pow(rand, diff) # manipulation to do whatever
-    rand = rand * 100
-    rand = round(rand, 2)
+    rand = calcOdds(name_1, name_2, param_1)
     
     # output
     log.info(f"{gradient(name_1, "ccFFFF", "FFccFF")}'s odds of dating {gradient(name_2, "FFcccc")} are approx. {rand}%!")
