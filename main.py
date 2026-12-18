@@ -59,12 +59,12 @@ if __name__ == "__main__":
     rand = round(rand, 2)
     
     # output
-    log.info(f"{name_1}'s odds of dating {name_2} are approx. ${rand}%!")
+    log.info(f"{gradient(name_1, "ccFFFF", "FFccFF")}'s odds of dating {gradient(name_2, "FFcccc")} are approx. {rand}%!")
     if rand < 5:
-        log.info(f"{name_1} does NOT have a chance...")
+        log.info(f"{gradient(name_1, "ccFFFF", "FFccFF")} does NOT have a chance...")
     elif rand < 50:
-        log.info(f"{name_1} has a good chance...")
+        log.info(f"{gradient(name_1, "ccFFFF", "FFccFF")} has a good chance...")
     elif rand < 75:
-        log.info(f"{name_1} should totally go for it!")
+        log.info(f"{gradient(name_1, "FFcccc")} should totally go for it!")
     else:
-        log.info(f"{name_1}, PLEASE go for it!")
+        log.info(f"{gradient(name_1, "FFcccc")}, PLEASE go for it!")
